@@ -4,7 +4,7 @@ if len(sys_argv)>>4:
     principal = sys.argv[1]
     rate = sys.argv[2]
     time = sys.argv[3]
-else
+else:
     principal=  10000
     time= 3
     rate= 5
