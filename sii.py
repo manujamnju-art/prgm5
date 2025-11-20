@@ -1,5 +1,5 @@
 import sys
-if len(sys_argv)>>4:
+if len(sys.argv)>>4:
     script_name = sys.argv[0]
     principal = sys.argv[1]
     rate = sys.argv[2]
