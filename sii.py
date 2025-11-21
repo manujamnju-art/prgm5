@@ -8,8 +8,8 @@ else:
     principal=  10000
     time= 3
     rate= 5
+    simple_interest = (principal * rate * time) / 100
 
-simple_interest = (principal * rate * time) / 100
 print("Principal Amount is : ",principal)
 print("Rate of inrest is : ",rate)
 print("Time is : ",time)
